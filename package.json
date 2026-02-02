@@ -1,0 +1,22 @@
+{
+  "name": "raumania-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot nội bộ cho server Minecraft Raumania",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["discord", "bot", "minecraft"],
+  "author": "Raumania Team",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.1",
+    "js-yaml": "^4.1.0"
+  }
+}

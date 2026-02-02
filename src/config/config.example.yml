@@ -1,0 +1,31 @@
+# Raumania Discord Bot Configuration
+# Copy file này thành config.yml và điều chỉnh theo nhu cầu
+
+# Cấu hình tên các slash commands
+# Thay đổi tên commands ở đây nếu muốn customize
+commands:
+  nap: "nap"           # Command tạo giao dịch nạp tiền
+  status: "status"     # Command kiểm tra trạng thái giao dịch
+  link: "link"         # Command liên kết Discord với Minecraft
+
+# Bot settings
+bot:
+  # Prefix cho logs (optional)
+  name: "Raumania Bot"
+  
+  # Presence/Activity của bot
+  activity:
+    type: "PLAYING"    # PLAYING, WATCHING, LISTENING, COMPETING
+    text: "Minecraft on Raumania"
+
+# Storage settings
+storage:
+  # Tự động backup storage files (planned feature)
+  auto_backup: false
+  backup_interval: 3600000  # 1 giờ (milliseconds)
+
+# Command permissions (planned feature)
+# Có thể thêm role IDs có quyền sử dụng commands
+permissions:
+  admin_roles: []
+  # VD: ["123456789012345678", "234567890123456789"]
