@@ -1,0 +1,8 @@
+node_modules/
+.env
+src/config/config.yml
+src/storage/users.json
+src/storage/transactions.json
+*.log
+.DS_Store
+Thumbs.db
